@@ -20,7 +20,7 @@ import requests, json
 
 
 #example CSV structure (magnitude, depth, latitude, longitude, tsunami)
-df = pd.read_csv(r'C:\Users\shems\Desktop\earthquake_data_tsunami.csv')
+df = pd.read_csv('earthquake_data_tsunami.csv')
 
 
 # In[8]:
